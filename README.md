@@ -1,3 +1,6 @@
+Name : Basina Harathi
+INTERNID : CIS1531
+
 # Student Performance Tracker
 
 A full-stack web application that manages student records and predicts student academic performance using Machine Learning.
